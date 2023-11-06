@@ -83,5 +83,5 @@ sudo systemctl stop kiirocoind.service
 
 13. Go back to your VPS and run: 
 ```
-sudo systemctl start kiirocoind.servce
+sudo systemctl start kiirocoind.service
 ```
