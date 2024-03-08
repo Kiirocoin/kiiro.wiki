@@ -52,13 +52,13 @@ sudo systemctl stop kiirocoind.service
 
 4. Right mouse click on the old collateral and select **Unlock unspent**
 
-![image](https://github.com/Kiirocoin/kiiro/assets/146014363/a0a475fb-8717-4bb7-92d0-d06abdc40091)
+![image](https://kiirocoin.org/assets2/img/github/3.png)
 
 5. Select enough inputs to make up 3000 KIIRO
 
 6. Enter in the address copied from step 2 and 3000 in the amount (**_do not check subtract fee from amount_**), click on send
 
-![image](https://github.com/Kiirocoin/kiiro/assets/146014363/241d1c37-a642-48a0-ac12-bc8b706ff1ce)
+![image](https://kiirocoin.org/assets2/img/github/4.png)
 
 7. From the **Masternodes** tab ensure your old MN is no longer listed
 
