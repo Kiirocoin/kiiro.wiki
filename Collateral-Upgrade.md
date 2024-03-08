@@ -44,7 +44,7 @@ sudo systemctl stop kiirocoind.service
 
 2. From the following window click on **Copy Address**
 
-![image](https://github.com/Kiirocoin/kiiro/assets/146014363/b1f05bb0-e2f4-46b1-bc88-bcacd99f0c01)
+![image](https://kiirocoin.org/assets2/img/github/2.png)
 
 3. Go to the **Send** Tab and Click on **Inputs**
 
