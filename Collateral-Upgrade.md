@@ -40,7 +40,7 @@ sudo systemctl stop kiirocoind.service
 
 1. From the **Receive** tab, label it **MN1 Collateral 3000** and amount 3000, the click **Request Payment**
 
-![image](https://github.com/Kiirocoin/kiiro/assets/146014363/90edf2de-6942-4639-9b6f-430ead647cf2)
+![image](https://kiirocoin.org/assets2/img/github/1.png)
 
 2. From the following window click on **Copy Address**
 
