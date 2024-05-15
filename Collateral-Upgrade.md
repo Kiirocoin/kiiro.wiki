@@ -38,7 +38,7 @@ sudo systemctl stop kiirocoind.service
 
 ### On your Kiirocoin Core Wallet
 
-1. From the **Receive** tab, label it **MN1 Collateral 4000** and amount 3000, the click **Request Payment**
+1. From the **Receive** tab, label it **MN1 Collateral 4000** and amount 4000, the click **Request Payment**
 
 ![image](https://kiirocoin.org/assets2/img/github/1.png)
 
