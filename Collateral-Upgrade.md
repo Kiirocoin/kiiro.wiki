@@ -62,7 +62,7 @@ sudo systemctl stop kiirocoind.service
 
 7. From the **Masternodes** tab ensure your old MN is no longer listed
 
-8. Ensure at least 1 confirmation from 3000 sent to your new collateral address
+8. Ensure at least 1 confirmation from 4000 sent to your new collateral address
 
 9. From the debug console run: `evoznode outputs`
 
