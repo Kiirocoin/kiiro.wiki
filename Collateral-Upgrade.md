@@ -56,7 +56,7 @@ sudo systemctl stop kiirocoind.service
 
 5. Select enough inputs to make up 20000 KIIRO
 
-6. Enter in the address copied from step 2 and 4000 in the amount (**_do not check subtract fee from amount_**), click on send
+6. Enter in the address copied from step 2 and 20000 in the amount (**_do not check subtract fee from amount_**), click on send
 
 ![image](https://kiirocoin.org/assets2/img/github/4.png)
 
