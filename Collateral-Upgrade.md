@@ -38,7 +38,7 @@ sudo systemctl stop kiirocoind.service
 
 ### On your Kiirocoin Core Wallet
 
-1. From the **Receive** tab, label it **MN1 Collateral 4000** and amount 4000, the click **Request Payment**
+1. From the **Receive** tab, label it **MN1 Collateral 20000** and amount 20000, the click **Request Payment**
 
 ![image](https://kiirocoin.org/assets2/img/github/1.png)
 
@@ -54,7 +54,7 @@ sudo systemctl stop kiirocoind.service
 
 ![image](https://kiirocoin.org/assets2/img/github/3.png)
 
-5. Select enough inputs to make up 4000 KIIRO
+5. Select enough inputs to make up 20000 KIIRO
 
 6. Enter in the address copied from step 2 and 4000 in the amount (**_do not check subtract fee from amount_**), click on send
 
@@ -66,7 +66,7 @@ sudo systemctl stop kiirocoind.service
 
 9. From the debug console run: `evoznode outputs`
 
-10. Find the transaction for your 4000 Kiiro collateral and take note of the index (0 or 1)
+10. Find the transaction for your 20000 Kiiro collateral and take note of the index (0 or 1)
 
 11. Create protx command
   * protx register collateralHash collateralIndex ipAndPort ownerAddress operatorPubKey votingAddress operatorReward payoutAddress feeSourceAddress
